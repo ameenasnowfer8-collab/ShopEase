@@ -1,8 +1,8 @@
-\# 🛍️ ShopEase – E-Commerce Website
+\#  ShopEase – E-Commerce Website
 
 
 
-\## 📌 Project Overview
+\##  Project Overview
 
 ShopEase is a React-based e-commerce web application designed to provide users with a simple and user-friendly shopping experience.
 
@@ -12,7 +12,7 @@ The project is developed using React.js with a component-based structure and CSS
 
 
 
-\## 🚀 Features
+\##  Features
 
 \- Simple and clean user interface.
 
@@ -24,7 +24,7 @@ The project is developed using React.js with a component-based structure and CSS
 
 
 
-\## 🛠️ Technologies Used
+\##  Technologies Used
 
 \- React.js
 
@@ -40,7 +40,7 @@ The project is developed using React.js with a component-based structure and CSS
 
 
 
-\## 📂 Project Structure
+\##  Project Structure
 
 ```text
 
@@ -68,7 +68,7 @@ shopease/
 
 
 
-\## ⚙️ Installation and Setup
+\##  Installation and Setup
 
 
 
@@ -118,13 +118,13 @@ The application will run in your browser at:
 
 
 
-\## 🎯 Project Goal
+\##  Project Goal
 
 The main goal of ShopEase is to develop an interactive and user-friendly e-commerce website using modern frontend technologies.
 
 
 
-\## 👩‍💻 Developer
+\##  Developer
 
 Developed as part of a Web Development learning project.
 
@@ -134,7 +134,7 @@ Developed as part of a Web Development learning project.
 
 
 
-⭐ Thank you for visiting ShopEase!
+&#x20;Thank you for visiting ShopEase!
 
 
 
